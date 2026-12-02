@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Contact</title>
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Canvas Confetti library for the form submission -->
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.5.1/dist/confetti.browser.min.js"></script>
+</head>
+<body style="background-color: #ffffff; margin: 0; padding: 0;">
+
+<!-- Header SAME AS HOME PAGE -->
+<header style="background-color: #ffffff; padding: 20px; text-align: center;">
+
+    <!-- Header Logo -->
+    <a href="index.html">
+        <img src="Images/cat-website-logo.png" alt="All About Cats Logo">
+    </a>
+
+    <!-- Navigation Menu -->
+    <nav>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="breeds.html">Cat Breeds</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="adoption.html">Adoption</a></li>
+            <li class="active"><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+</header>
+
+<!-- Page Content -->
+<main>
+<section>
+    <h1>Contact</h1>
+
+    <form action="#" method="post" id="form">
+
+        <!-- Fieldset 1: Text inputs -->
+        <fieldset>
+            <legend>Your Information</legend>
+
+            <label for="fullName">Full Name:</label>
+            <input type="text" id="fullName" name="fullName" placeholder="Jane Smith" required>
+            <br>
+
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" placeholder="jane@example.com" required>
+            <br>
+
+            <label for="phone">Phone Number:</label>
+            <input type="tel" id="phone" name="phone" pattern="[0-9]{3}-[0-9]{3}-[0-9]{4}" placeholder="123-456-7890">
+            <br>
+
+            <label for="catName">Your Cat's Name:</label>
+            <input type="text" id="catName" name="catName" placeholder="Whiskers">
+            <br>
+        </fieldset>
+
+        <!-- Fieldset 2: Select box with an "Other" follow-up -->
+        <fieldset>
+            <legend>Reason for Contacting Us</legend>
+
+            <label for="reason">Why are you contacting us?</label>
+            <br>
+            <select id="reason" name="reason">
+                <option value="story">I want to share my cat story</option>
+                <option value="adoption">I have a question about adoption</option>
+                <option value="breeds">I have a question about cat breeds</option>
+                <option value="other">Other</option>
+            </select>
+            <br>
+
+            <label for="otherReason">If other, please explain:</label>
+            <br>
+            <input type="text" id="otherReason" name="otherReason" placeholder="Tell us more">
+            <br>
+        </fieldset>
+
+        <!-- Fieldset 3: Checkboxes -->
+        <fieldset>
+            <legend>Your Interests</legend>
+
+            <h4>Which topics interest you? (Select all that apply)</h4>
+
+            <input type="checkbox" id="interestBreeds" name="interestBreeds" value="breeds">
+            <label for="interestBreeds">Cat Breeds</label>
+            <br>
+
+            <input type="checkbox" id="interestPhotos" name="interestPhotos" value="photos">
+            <label for="interestPhotos">Cat Photos</label>
+            <br>
+
+            <input type="checkbox" id="interestAdoption" name="interestAdoption" value="adoption">
+            <label for="interestAdoption">Adoption</label>
+            <br>
+
+            <input type="checkbox" id="interestCare" name="interestCare" value="care">
+            <label for="interestCare">Cat Care Tips</label>
+            <br>
+        </fieldset>
+
+        <!-- Fieldset 4: Radio buttons -->
+        <fieldset>
+            <legend>Stay in Touch</legend>
+
+            <h4>Would you like to receive our newsletter?</h4>
+
+            <input type="radio" id="newsletterYes" name="newsletter" value="yes">
+            <label for="newsletterYes">Yes, please!</label>
+            <br>
+
+            <input type="radio" id="newsletterNo" name="newsletter" value="no">
+            <label for="newsletterNo">No, thank you</label>
+            <br>
+        </fieldset>
+
+        <!-- Fieldset 5: Text area -->
+        <fieldset>
+            <legend>Your Message</legend>
+
+            <label for="story">Share your cat story or ask us a question:</label>
+            <br>
+            <textarea id="story" name="story" rows="5" cols="50" placeholder="Type your message here"></textarea>
+            <br>
+        </fieldset>
+
+        <!-- Submit button -->
+        <p><input type="submit" value="Send Message"></p>
+
+    </form>
+
+    <!-- Form submission: clears the form, shows a popup, and launches confetti -->
+    <script>
+        document.getElementById('form').addEventListener('submit', function(event) {
+            event.preventDefault();
+            alert('Thank you for contacting the Cat Club! We\'ll be in touch soon!');
+            document.getElementById('form').reset();
+            confetti();
+        });
+    </script>
+</section>
+</main>
+
+<!-- Footer EXACTLY THE SAME AS HOME PAGE -->
+<footer style="background-color: #ffffff; padding: 20px;">
+    <h2>Contact Us</h2>
+    <p>1-800-CAT-LOVE | catclub@example.com</p>
+    <p>123 Cat Street, Cat Town, USA 00000</p>
+
+    <ul>
+        <li><a href="https://www.facebook.com" target="_blank">Facebook</a></li>
+        <li><a href="https://twitter.com" target="_blank">Twitter</a></li>
+        <li><a href="https://www.instagram.com" target="_blank">Instagram</a></li>
+    </ul>
+
+    <p>(c) 2026. All Rights Reserved. | <a href="#">Privacy Policy</a></p>
+</footer>
+
+</body>
+</html>
